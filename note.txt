@@ -1,0 +1,10 @@
+TASK:
+- detect if spam or phishing (start w/ binary classification) via LLM
+- no ground truths
+
+https://huggingface.co/google/gemma-3-270m-it
+
+- start w/ inference
+
+
+- github repo / send link
